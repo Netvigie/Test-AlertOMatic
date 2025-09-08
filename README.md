@@ -40,6 +40,11 @@ docker-compose up -d
 docker-compose ps
 ```
 
+4. **Rentrer dans le container**
+```bash
+docker compose exec app sh
+```
+
 ### Services disponibles
 
 | Service | URL | Identifiants |
